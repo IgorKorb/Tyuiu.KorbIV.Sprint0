@@ -11,7 +11,7 @@ int main()
     cout << "Введите ФИО :";
     string a;
     cin >> a;
-    cout << a << endl;
+    // cout << a << endl;
     int v;
     cin >> v;
     cout << "Возраст = " << v;
