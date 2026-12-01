@@ -9,12 +9,12 @@ int main()
     setlocale(LC_ALL, "Russian");
     cout << "Hello World!\n";
     cout << "Введите ФИО :";
-    string a;
-    cin >> a;
-    // cout << a << endl;
-    int v;
-    cin >> v;
-    cout << "Возраст = " << v;
+    string fio;
+    cin >> fio;
+    cout << "Введите возраст :";
+    int age;
+    cin >> age;
+    cout << "ФИО :"<<fio<<" Возраст :" << age;
     return 0;
 }
 
